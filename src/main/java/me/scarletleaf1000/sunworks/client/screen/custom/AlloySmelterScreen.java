@@ -1,10 +1,10 @@
-package me.scarletleaf1000.sunworks.screen.custom;
+package me.scarletleaf1000.sunworks.client.screen.custom;
 
 import com.mojang.blaze3d.systems.RenderSystem;
 import me.scarletleaf1000.sunworks.Sunworks;
-import me.scarletleaf1000.sunworks.screen.widget.ConfigurationPanelWidget;
-import me.scarletleaf1000.sunworks.screen.widget.ConfigurationTabButton;
-import net.minecraft.ResourceLocationException;
+import me.scarletleaf1000.sunworks.client.screen.renderer.EnergyDisplayTooltipArea;
+import me.scarletleaf1000.sunworks.client.screen.widget.ConfigurationPanelWidget;
+import me.scarletleaf1000.sunworks.client.screen.widget.ConfigurationTabButton;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
 import net.minecraft.client.renderer.GameRenderer;
@@ -13,22 +13,29 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.player.Inventory;
 import org.lwjgl.glfw.GLFW;
 
-public class SolarAlloySmelterScreen extends AbstractContainerScreen<SolarAlloySmelterMenu> {
+import java.util.Optional;
+
+import static me.scarletleaf1000.sunworks.util.MouseUtil.*;
+
+public class AlloySmelterScreen extends AbstractContainerScreen<AlloySmelterMenu> {
     private static final ResourceLocation GUI_TEXTURE =
-            ResourceLocation.fromNamespaceAndPath(Sunworks.MOD_ID, "textures/gui/container/solar_alloy_smelter.png");
+            ResourceLocation.fromNamespaceAndPath(Sunworks.MOD_ID, "textures/gui/container/alloy_smelter.png");
     private static final ResourceLocation ARROW_TEXTURE =
             ResourceLocation.fromNamespaceAndPath(Sunworks.MOD_ID, "textures/gui/container/alloy_progress.png");
 
+    private EnergyDisplayTooltipArea energyInfoArea;
     private ConfigurationTabButton configTab;
     private ConfigurationPanelWidget configPanel;
 
-    public SolarAlloySmelterScreen(SolarAlloySmelterMenu menu, Inventory playerInventory, Component title) {
+    public AlloySmelterScreen(AlloySmelterMenu menu, Inventory playerInventory, Component title) {
         super(menu, playerInventory, title);
     }
 
     @Override
     protected void init() {
         super.init();
+
+        assignEnergyInfoArea();
 
         int x = (width - imageWidth) / 2;
         int y = (height - imageHeight) / 2;
@@ -84,6 +91,26 @@ public class SolarAlloySmelterScreen extends AbstractContainerScreen<SolarAlloyS
         }
         return super.keyPressed(keyCode, scanCode, modifiers);
     }
+    private void renderEnergyAreaTooltip(GuiGraphics guiGraphics, int pMouseX, int pMouseY, int x, int y) {
+        if(isMouseAboveArea(pMouseX, pMouseY, x, y, 160, 11, 8, 64)) {
+            guiGraphics.renderTooltip(this.font, energyInfoArea.getTooltips(),
+                    Optional.empty(), pMouseX - x, pMouseY - y);
+        }
+    }
+
+    private void assignEnergyInfoArea() {
+        energyInfoArea = new EnergyDisplayTooltipArea(((width - imageWidth) / 2) + 160,
+                ((height - imageHeight) / 2) + 11, menu.blockEntity.getEnergyStorage(null));
+    }
+
+    @Override
+    protected void renderLabels(GuiGraphics guiGraphics, int pMouseX, int pMouseY) {
+        int x = (width - imageWidth) / 2;
+        int y = (height - imageHeight) / 2;
+
+        renderEnergyAreaTooltip(guiGraphics, pMouseX, pMouseY, x, y);
+    }
+
 
     @Override
     protected void renderBg(GuiGraphics guiGraphics, float partialTick, int mouseX, int mouseY) {
@@ -96,6 +123,7 @@ public class SolarAlloySmelterScreen extends AbstractContainerScreen<SolarAlloyS
         guiGraphics.blit(GUI_TEXTURE, x, y, 0, 0, imageWidth, imageHeight);
 
         renderProgressArrow(guiGraphics, x, y);
+        energyInfoArea.render(guiGraphics);
     }
 
     private void renderProgressArrow(GuiGraphics guiGraphics, int x, int y) {

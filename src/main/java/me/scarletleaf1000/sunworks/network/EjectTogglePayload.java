@@ -9,7 +9,7 @@ import net.minecraft.resources.ResourceLocation;
 
 /**
  * Sent client -> server when the player clicks the eject toggle button in the {@link
- * me.scarletleaf1000.sunworks.screen.widget.ConfigurationPanelWidget}, asking the server to
+ * me.scarletleaf1000.sunworks.client.screen.widget.ConfigurationPanelWidget}, asking the server to
  * flip that machine's {@link me.scarletleaf1000.sunworks.block.entity.io.ConfigurableMachine#isEjectEnabled()}.
  */
 public record EjectTogglePayload(BlockPos pos) implements CustomPacketPayload {

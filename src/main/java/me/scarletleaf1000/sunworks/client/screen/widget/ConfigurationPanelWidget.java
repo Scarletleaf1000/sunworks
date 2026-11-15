@@ -1,4 +1,4 @@
-package me.scarletleaf1000.sunworks.screen.widget;
+package me.scarletleaf1000.sunworks.client.screen.widget;
 
 import com.mojang.blaze3d.systems.RenderSystem;
 import me.scarletleaf1000.sunworks.Sunworks;

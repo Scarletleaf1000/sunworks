@@ -1,8 +1,8 @@
-package me.scarletleaf1000.sunworks.screen.custom;
+package me.scarletleaf1000.sunworks.client.screen.custom;
 
 import me.scarletleaf1000.sunworks.block.ModBlocks;
-import me.scarletleaf1000.sunworks.block.entity.custom.processor.SolarAlloySmelterBlockEntity;
-import me.scarletleaf1000.sunworks.screen.ModMenuTypes;
+import me.scarletleaf1000.sunworks.block.entity.custom.processor.AlloySmelterBlockEntity;
+import me.scarletleaf1000.sunworks.client.screen.ModMenuTypes;
 import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.entity.player.Player;
@@ -13,18 +13,18 @@ import net.minecraft.world.level.block.entity.BlockEntity;
 import net.neoforged.neoforge.items.SlotItemHandler;
 import org.jetbrains.annotations.Nullable;
 
-public class SolarAlloySmelterMenu extends AbstractContainerMenu {
-    public final SolarAlloySmelterBlockEntity blockEntity;
+public class AlloySmelterMenu extends AbstractContainerMenu {
+    public final AlloySmelterBlockEntity blockEntity;
     private final Level level;
     private final ContainerData data;
 
-    public SolarAlloySmelterMenu(int containerId, Inventory inv, FriendlyByteBuf extradata) {
+    public AlloySmelterMenu(int containerId, Inventory inv, FriendlyByteBuf extradata) {
        this(containerId, inv, inv.player.level().getBlockEntity(extradata.readBlockPos()), new SimpleContainerData(2));
     }
 
-    public SolarAlloySmelterMenu(int containerId, Inventory inv, @Nullable BlockEntity blockEntity, ContainerData data) {
-        super(ModMenuTypes.SOLAR_ALLOY_SMELTER_MENU.get(), containerId);
-        this.blockEntity = (SolarAlloySmelterBlockEntity) blockEntity;
+    public AlloySmelterMenu(int containerId, Inventory inv, @Nullable BlockEntity blockEntity, ContainerData data) {
+        super(ModMenuTypes.ALLOY_SMELTER_MENU.get(), containerId);
+        this.blockEntity = (AlloySmelterBlockEntity) blockEntity;
         this.level = blockEntity.getLevel();
         this.data = data;
 
@@ -91,7 +91,7 @@ public class SolarAlloySmelterMenu extends AbstractContainerMenu {
     @Override
     public boolean stillValid(Player player) {
         return stillValid(ContainerLevelAccess.create(level, blockEntity.getBlockPos()),
-                player, ModBlocks.SOLAR_ALLOY_SMELTER.get());
+                player, ModBlocks.ALLOY_SMELTER.get());
     }
 
     private void addPlayerInventory(Inventory playerInventory) {

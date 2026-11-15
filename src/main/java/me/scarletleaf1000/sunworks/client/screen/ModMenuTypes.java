@@ -1,8 +1,8 @@
-package me.scarletleaf1000.sunworks.screen;
+package me.scarletleaf1000.sunworks.client.screen;
 
 import me.scarletleaf1000.sunworks.Sunworks;
-import me.scarletleaf1000.sunworks.screen.custom.AlloySmelterMenu;
-import me.scarletleaf1000.sunworks.screen.custom.SolarAlloySmelterMenu;
+import me.scarletleaf1000.sunworks.client.screen.custom.AlloySmelterMenu;
+import me.scarletleaf1000.sunworks.client.screen.custom.SolarAlloySmelterMenu;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.inventory.AbstractContainerMenu;
 import net.minecraft.world.inventory.MenuType;

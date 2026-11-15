@@ -10,7 +10,7 @@ import net.minecraft.resources.ResourceLocation;
 
 /**
  * Sent client -> server when the player clicks a face button in the {@link
- * me.scarletleaf1000.sunworks.screen.widget.ConfigurationPanelWidget}, asking the server to
+ * me.scarletleaf1000.sunworks.client.screen.widget.ConfigurationPanelWidget}, asking the server to
  * cycle that side's {@link me.scarletleaf1000.sunworks.block.entity.io.IOType} forward.
  */
 public record SideConfigCyclePayload(BlockPos pos, RelativeSide side) implements CustomPacketPayload {

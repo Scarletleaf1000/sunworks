@@ -1,4 +1,4 @@
-package me.scarletleaf1000.sunworks.screen.renderer;
+package me.scarletleaf1000.sunworks.client.screen.renderer;
 
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.network.chat.Component;

@@ -11,7 +11,7 @@ import me.scarletleaf1000.sunworks.block.entity.io.SideConfiguration;
 import me.scarletleaf1000.sunworks.recipe.ModRecipes;
 import me.scarletleaf1000.sunworks.recipe.custom.AlloySmelterRecipe;
 import me.scarletleaf1000.sunworks.recipe.custom.AlloySmelterRecipeInput;
-import me.scarletleaf1000.sunworks.screen.custom.AlloySmelterMenu;
+import me.scarletleaf1000.sunworks.client.screen.custom.AlloySmelterMenu;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.HolderLookup;
