@@ -4,6 +4,7 @@ import com.mojang.logging.LogUtils;
 import me.scarletleaf1000.sunworks.beams.ModBeamTypes;
 import me.scarletleaf1000.sunworks.block.ModBlocks;
 import me.scarletleaf1000.sunworks.block.entity.ModBlockEntities;
+import me.scarletleaf1000.sunworks.block.entity.renderer.PedestalBlockEntityRenderer;
 import me.scarletleaf1000.sunworks.client.overlay.MachineOverlayRenderer;
 import me.scarletleaf1000.sunworks.client.renderer.blockentity.ReflectionPanelRenderer;
 import me.scarletleaf1000.sunworks.compat.ponder.PonderSunworksPlugin;
@@ -134,6 +135,11 @@ public class Sunworks {
                     ResourceLocation.fromNamespaceAndPath(Sunworks.MOD_ID, "machine_overlay_layer"),
                     new MachineOverlayRenderer()
             );
+        }
+
+        @SubscribeEvent
+        public static void registerBER(EntityRenderersEvent.RegisterRenderers event) {
+            event.registerBlockEntityRenderer(ModBlockEntities.PEDESTAL_BE.get(), PedestalBlockEntityRenderer::new);
         }
     }
 }

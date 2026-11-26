@@ -6,6 +6,7 @@ import me.scarletleaf1000.sunworks.block.entity.custom.generator.HelioreceiverBl
 import me.scarletleaf1000.sunworks.block.entity.custom.generator.ReflectionPanelBlockEntity;
 import me.scarletleaf1000.sunworks.block.entity.custom.generator.SolarPanelBlockEntity;
 import me.scarletleaf1000.sunworks.block.entity.custom.logistics.LaserRelayBlockEntity;
+import me.scarletleaf1000.sunworks.block.entity.custom.processor.PedestalBlockEntity;
 import me.scarletleaf1000.sunworks.block.entity.custom.logistics.SunwellBlockEntity;
 import me.scarletleaf1000.sunworks.block.entity.custom.multiblock.CoronaTapBlockEntity;
 import me.scarletleaf1000.sunworks.block.entity.custom.multiblock.EnergyPortBlockEntity;
@@ -60,6 +61,10 @@ public class ModBlockEntities {
     public static final Supplier<BlockEntityType<SunwellBlockEntity>> SUNWELL_BE =
             BLOCK_ENTITIES.register("sunwell_be", () -> BlockEntityType.Builder.of(
                     SunwellBlockEntity::new, ModBlocks.SUNWELL.get()).build(null));
+
+    public static final Supplier<BlockEntityType<PedestalBlockEntity>> PEDESTAL_BE =
+            BLOCK_ENTITIES.register("pedestal_be", () -> BlockEntityType.Builder.of(
+                    PedestalBlockEntity::new, ModBlocks.PEDESTAL.get()).build(null));
 
     public static void register(IEventBus eventBus) {
         BLOCK_ENTITIES.register(eventBus);

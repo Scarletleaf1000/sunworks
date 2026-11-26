@@ -72,6 +72,8 @@ public class ModCreativeModeTabs {
 
                        output.accept(ModBlocks.SOLAR_ALLOY_SMELTER);
                        output.accept(ModBlocks.ALLOY_SMELTER);
+                       output.accept(ModBlocks.PEDESTAL);
+
                        output.accept(ModBlocks.SOLAR_PANEL);
                        output.accept(ModBlocks.REFLECTION_PANEL);
                        output.accept(ModBlocks.HELIORECEIVER);

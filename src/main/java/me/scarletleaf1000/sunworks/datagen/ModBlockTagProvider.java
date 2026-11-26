@@ -66,7 +66,7 @@ public class ModBlockTagProvider extends BlockTagsProvider {
                 .add(ModBlocks.ADVANCED_MACHINE_CASING.get())
                 .add(ModBlocks.ULTIMATE_MACHINE_CASING.get())
                 .add(ModBlocks.CORONA_TAP.get())
-                //.add(ModBlocks.CORONA_TAP_INTERFACE.get())
+                .add(ModBlocks.PEDESTAL.get())
         ;
 
         this.tag(BlockTags.NEEDS_IRON_TOOL)

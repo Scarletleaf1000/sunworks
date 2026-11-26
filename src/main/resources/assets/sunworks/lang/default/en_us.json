@@ -53,11 +53,13 @@
   "block.sunworks.single_laser_relay": "Single Laser Relay",
   "block.sunworks.double_laser_relay": "Double Laser Relay",
   "block.sunworks.sunwell": "Sunwell",
+  "block.sunworks.pedestal": "Pedestal",
 
   "tooltip.sunworks.reflection_panel.description": "Reflects sunlight toward a linked block.",
   "tooltip.sunworks.helioreceiver.description": "Generates power from linked reflection panels.",
   "tooltip.sunworks.laser.description": "Shoots a laser out of a connected inventory to transfer power.",
   "tooltip.sunworks.sunwell.description": "Charges when powered with a redstone signal, Discharges when unpowered.",
+  "tooltip.sunworks.pedestal.description": "Holds one item for processing.",
 
   "block.menu.sunworks.solar_alloy_smelter": "Simple Solar Alloy Smelter",
   "block.menu.sunworks.alloy_smelter": "Alloy Smelter",

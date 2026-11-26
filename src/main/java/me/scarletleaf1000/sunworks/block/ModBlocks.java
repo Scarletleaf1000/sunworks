@@ -6,6 +6,7 @@ import me.scarletleaf1000.sunworks.block.custom.ModifierBlock;
 import me.scarletleaf1000.sunworks.block.custom.logistics.LaserRelayBlock;
 import me.scarletleaf1000.sunworks.block.custom.logistics.SunwellBlock;
 import me.scarletleaf1000.sunworks.block.custom.processor.AlloySmelterBlock;
+import me.scarletleaf1000.sunworks.block.custom.processor.PedestalBlock;
 import me.scarletleaf1000.sunworks.block.custom.processor.SolarAlloySmelterBlock;
 import me.scarletleaf1000.sunworks.block.custom.generator.HelioreceiverBlock;
 import me.scarletleaf1000.sunworks.block.custom.generator.ReflectionPanelBlock;
@@ -206,6 +207,16 @@ public class ModBlocks {
             ),
             block -> new DescriptiveBlockItem(block, new Item.Properties(),
                     Component.translatable("tooltip.sunworks.sunwell.description")));
+
+    public static final DeferredBlock<Block> PEDESTAL = registerBlock("pedestal",
+          () -> new PedestalBlock(BlockBehaviour.Properties.of()
+                .strength(3.5f, 5f)
+                .sound(SoundType.METAL)
+                .requiresCorrectToolForDrops()
+                .noOcclusion()
+          ),
+          block -> new DescriptiveBlockItem(block, new Item.Properties(),
+                Component.translatable("tooltip.sunworks.pedestal.description")));
 
 
     private static DeferredBlock<Block> registerOre(String name, boolean deepslate) {

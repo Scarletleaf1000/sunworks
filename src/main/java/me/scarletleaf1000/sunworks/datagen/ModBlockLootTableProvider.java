@@ -50,6 +50,7 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(ModBlocks.SINGLE_LASER_RELAY.get());
         dropSelf(ModBlocks.DOUBLE_LASER_RELAY.get());
         dropSelf(ModBlocks.SUNWELL.get());
+        dropSelf(ModBlocks.PEDESTAL.get());
 
         dropOther(ModBlocks.DEAD_CHORUS_PLANT.get(), ModItems.CHORUS_HUSK.get());
 
