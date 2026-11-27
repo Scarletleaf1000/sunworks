@@ -219,13 +219,13 @@ public class ModBlocks {
           block -> new DescriptiveBlockItem(block, new Item.Properties(),
                 Component.translatable("tooltip.sunworks.pedestal.description")));
 
-    public static final DeferredBlock<Block> LASER_LENS = registerBlock("laser_lens",
+    /* public static final DeferredBlock<Block> LASER_LENS = registerBlock("laser_lens",
           () -> new LaserLensBlock(BlockBehaviour.Properties.of()
                 .strength(3f, 3f)
                 .sound(SoundType.METAL)
                 .requiresCorrectToolForDrops()
                 .noOcclusion()
-          ));
+          )); */
 
 
     private static DeferredBlock<Block> registerOre(String name, boolean deepslate) {
