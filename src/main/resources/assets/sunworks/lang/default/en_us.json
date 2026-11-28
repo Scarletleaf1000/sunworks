@@ -78,16 +78,16 @@
 
   "sunworks.ponder.helioreceiver_linking.header": "Linking Helioreceivers",
 
-  "tooltip.sunworks.hold_shift": "Hold SHIFT for details",
-  "tooltip.sunworks.solar_panel.power_generation": "Maximum Power Generation: 30 FE/t",
-  "tooltip.sunworks.solar_panel.energy_storage": "Energy Storage: 16000 FE",
+  "tooltip.sunworks.hold_shift": "Hold §eShift§r for Details",
+  "tooltip.sunworks.solar_panel.power_generation": "└ §9⚡ 30 FE/t §7Max Generation",
+  "tooltip.sunworks.solar_panel.energy_storage": "└ §9⚡ 16.000 §7Energy Storage",
   "tooltip.sunworks.solar_alloy_smelter.description": "Uses solar power to smelt raw materials into alloys.",
   "tooltip.sunworks.alloy_smelter.description": "Smelts raw materials into alloys.",
 
   "gui.sunworks.configuration_tab": "Side Configuration",
 
-  "gui.sunworks.eject_on": "Eject: ON",
-  "gui.sunworks.eject_off": "Eject: OFF",
+  "gui.sunworks.eject_on": "Eject: §aON",
+  "gui.sunworks.eject_off": "Eject: §cOFF",
 
   "gui.sunworks.side.front": "Front",
   "gui.sunworks.side.back": "Back",

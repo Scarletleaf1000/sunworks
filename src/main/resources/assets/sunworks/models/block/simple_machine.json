@@ -1,0 +1,25 @@
+{
+    "parent": "block/cube",
+    "textures": {
+    	"back": "sunworks:block/simple_machine_side",
+    	"west": "sunworks:block/simple_machine_side",
+    	"east": "sunworks:block/simple_machine_side",
+    	"face": "sunworks:block/simple_machine_side",
+		"top": "sunworks:block/simple_machine_top",
+		"bottom": "sunworks:block/simple_machine_bottom",
+    	"particle": "sunworks:block/simple_machine_side"
+    },
+    "elements": [
+        {   "from": [ 0, 0, 0 ],
+            "to": [ 16, 16, 16 ],
+            "faces": {
+                "down":  { "uv": [ 0, 0, 16, 16 ], "texture": "#bottom", "cullface": "down" },
+                "up":    { "uv": [ 0, 0, 16, 16 ], "texture": "#top", "cullface": "up" },
+                "north": { "uv": [ 0, 0, 16, 16 ], "texture": "#face", "cullface": "north" },
+                "south": { "uv": [ 0, 0, 16, 16 ], "texture": "#back", "cullface": "south" },
+                "west":  { "uv": [ 0, 0, 16, 16 ], "texture": "#west", "cullface": "west" },
+                "east":  { "uv": [ 0, 0, 16, 16 ], "texture": "#east", "cullface": "east" }
+            }
+        }
+    ]
+}
